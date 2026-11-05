@@ -4,6 +4,7 @@
 
 Antresol — домашний медиасервер и приложение для iPhone, iPad и Mac. Он упорядочивает и воспроизводит фильмы, сериалы, музыку, книги, аудиокниги и комиксы, которые хранятся на вашем компьютере или NAS, — в одной аккуратной медиатеке. Контент не предоставляется.
 
+- Исходный код сервера: https://github.com/antresol-app/antresol
 - Сайт: https://sidun-av.github.io/antresol/ru/
 - Установка: https://sidun-av.github.io/antresol/ru/install.html
 - Поддержка: https://sidun-av.github.io/antresol/ru/support.html
@@ -31,14 +32,14 @@ docker run -d --name antresol --restart unless-stopped \
   -v /путь/к/config:/config \
   -v /путь/к/медиатеке:/media \
   -e VAULT_MEDIA_ROOT=/media \
-  ghcr.io/sidun-av/antresol-server:latest
+  ghcr.io/antresol-app/antresol-server:latest
 ```
 
 Образ для `linux/amd64` и `linux/arm64`, `ffmpeg` уже внутри.
 
 ### Готовый файл
 
-Скачайте архив для своей системы на странице [выпусков](https://github.com/sidun-av/antresol/releases/latest) (Linux x86-64 и ARM64, macOS Apple Silicon и Intel), установите `ffmpeg` и запустите:
+Скачайте архив для своей системы на странице [выпусков](https://github.com/antresol-app/antresol/releases/latest) (Linux x86-64 и ARM64, macOS Apple Silicon и Intel), установите `ffmpeg` и запустите:
 
 ```sh
 VAULT_DATA_DIR=~/antresol/config VAULT_MEDIA_ROOT=~/antresol ./antresol-server
@@ -81,7 +82,7 @@ VAULT_DATA_DIR=~/antresol/config VAULT_MEDIA_ROOT=~/antresol ./antresol-server
 
 ## Поддержка
 
-Вопросы и сообщения об ошибках: [Issues](https://github.com/sidun-av/antresol/issues). Отвечаем по-русски и по-английски.
+Вопросы и сообщения об ошибках: [Issues](https://github.com/antresol-app/antresol/issues). Отвечаем по-русски и по-английски.
 
 ## Лицензия
 

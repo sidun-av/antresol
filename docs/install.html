@@ -13,10 +13,10 @@
   -v /path/to/config:/config \
   -v /path/to/library:/media \
   -e VAULT_MEDIA_ROOT=/media \
-  ghcr.io/sidun-av/antresol-server:latest</pre>
+  ghcr.io/antresol-app/antresol-server:latest</pre>
 <p>The image is built for <code>linux/amd64</code> and <code>linux/arm64</code> and includes <code>ffmpeg</code>.</p>
 <h2>Ready-made binary</h2>
-<p>Download the archive for your system from the <a href="https://github.com/sidun-av/antresol/releases/latest">releases page</a> (Linux x86-64 and ARM64, macOS Apple Silicon and Intel), install <code>ffmpeg</code> and run:</p>
+<p>Download the archive for your system from the <a href="https://github.com/antresol-app/antresol/releases/latest">releases page</a> (Linux x86-64 and ARM64, macOS Apple Silicon and Intel), install <code>ffmpeg</code> and run:</p>
 <pre>VAULT_DATA_DIR=~/antresol/config VAULT_MEDIA_ROOT=~/antresol ./antresol-server</pre>
 <p class="muted">On macOS the binary is not signed yet: before the first run, execute <code>xattr -d com.apple.quarantine antresol-server</code>.</p>
 <h2>First run</h2>
@@ -44,5 +44,5 @@
 <p class="muted">For access over the internet, use https through a reverse proxy or a VPN such as Tailscale. Only add files you have the rights to.</p>
 <p class="muted">Third-party licences are in <code>THIRD_PARTY_LICENSES.md</code> in every archive.</p>
 </main>
-<footer>© 2026 Aleksandr Sidun · Antresol — an app and a server for your own media library. No content is provided. · <a href="https://github.com/sidun-av/antresol">GitHub</a> · <a href="https://github.com/sidun-av/antresol/issues">Contact</a></footer>
+<footer>© 2026 Aleksandr Sidun · Antresol — an app and a server for your own media library. No content is provided. · <a href="https://github.com/sidun-av/antresol">GitHub</a> · <a href="https://github.com/antresol-app/antresol/issues">Contact</a></footer>
 </body></html>

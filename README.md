@@ -4,6 +4,7 @@
 
 Antresol is a self-hosted home media server and a player app for iPhone, iPad and Mac. It organises and plays the films, TV shows, music, books, audiobooks and comics you keep on your own computer or NAS, in one clean, native library. No content is provided.
 
+- Source code of the server: https://github.com/antresol-app/antresol
 - Website: https://sidun-av.github.io/antresol/
 - Install guide: https://sidun-av.github.io/antresol/install.html
 - Support: https://sidun-av.github.io/antresol/support.html
@@ -31,14 +32,14 @@ docker run -d --name antresol --restart unless-stopped \
   -v /path/to/config:/config \
   -v /path/to/library:/media \
   -e VAULT_MEDIA_ROOT=/media \
-  ghcr.io/sidun-av/antresol-server:latest
+  ghcr.io/antresol-app/antresol-server:latest
 ```
 
 The image is built for `linux/amd64` and `linux/arm64` and includes `ffmpeg`.
 
 ### Ready-made binary
 
-Download the archive for your system from [Releases](https://github.com/sidun-av/antresol/releases/latest) (Linux x86-64 and ARM64, macOS Apple Silicon and Intel), install `ffmpeg` and run:
+Download the archive for your system from [Releases](https://github.com/antresol-app/antresol/releases/latest) (Linux x86-64 and ARM64, macOS Apple Silicon and Intel), install `ffmpeg` and run:
 
 ```sh
 VAULT_DATA_DIR=~/antresol/config VAULT_MEDIA_ROOT=~/antresol ./antresol-server
@@ -81,7 +82,7 @@ The developer collects no data. The app talks only to the server address you ent
 
 ## Support
 
-Questions and bug reports: [Issues](https://github.com/sidun-av/antresol/issues). We answer in English and Russian.
+Questions and bug reports: [Issues](https://github.com/antresol-app/antresol/issues). We answer in English and Russian.
 
 ## Licence
 

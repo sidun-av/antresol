@@ -13,10 +13,10 @@
   -v /путь/к/config:/config \
   -v /путь/к/медиатеке:/media \
   -e VAULT_MEDIA_ROOT=/media \
-  ghcr.io/sidun-av/antresol-server:latest</pre>
+  ghcr.io/antresol-app/antresol-server:latest</pre>
 <p>Образ для <code>linux/amd64</code> и <code>linux/arm64</code>, <code>ffmpeg</code> уже внутри.</p>
 <h2>Готовый файл</h2>
-<p>Скачайте архив для своей системы на <a href="https://github.com/sidun-av/antresol/releases/latest">странице выпусков</a> (Linux x86-64 и ARM64, macOS Apple Silicon и Intel), установите <code>ffmpeg</code> и запустите:</p>
+<p>Скачайте архив для своей системы на <a href="https://github.com/antresol-app/antresol/releases/latest">странице выпусков</a> (Linux x86-64 и ARM64, macOS Apple Silicon и Intel), установите <code>ffmpeg</code> и запустите:</p>
 <pre>VAULT_DATA_DIR=~/antresol/config VAULT_MEDIA_ROOT=~/antresol ./antresol-server</pre>
 <p class="muted">На macOS файл пока не подписан: перед первым запуском выполните <code>xattr -d com.apple.quarantine antresol-server</code>.</p>
 <h2>Первый запуск</h2>
@@ -44,5 +44,5 @@
 <p class="muted">Для доступа из интернета используйте https через обратный прокси или VPN (например, Tailscale). Добавляйте в медиатеку только файлы, на которые у вас есть права.</p>
 <p class="muted">Лицензии сторонних компонентов — в файле <code>THIRD_PARTY_LICENSES.md</code> в каждом архиве.</p>
 </main>
-<footer>© 2026 Aleksandr Sidun · Antresol — приложение и сервер для вашей собственной медиатеки. Контент не предоставляется. · <a href="https://github.com/sidun-av/antresol">GitHub</a> · <a href="https://github.com/sidun-av/antresol/issues">Связаться</a></footer>
+<footer>© 2026 Aleksandr Sidun · Antresol — приложение и сервер для вашей собственной медиатеки. Контент не предоставляется. · <a href="https://github.com/sidun-av/antresol">GitHub</a> · <a href="https://github.com/antresol-app/antresol/issues">Связаться</a></footer>
 </body></html>
