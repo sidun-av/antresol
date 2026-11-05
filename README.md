@@ -2,7 +2,7 @@
 
 **English** · [Русский](README.ru.md)
 
-Antresol is a self-hosted home media server and a player app for iPhone, iPad and Mac. It organises and plays the films, TV shows, music, books, audiobooks and comics you keep on your own computer or NAS, in one clean, native library. No content is provided.
+Antresol is a self-hosted home media server with player apps for iPhone, iPad and Mac, Apple TV, Android TV and Android phones and tablets. It organises and plays the films, TV shows, music, books, audiobooks and comics you keep on your own computer or NAS, in one clean, native library. No content is provided.
 
 - Website: https://sidun-av.github.io/antresol/
 - Install guide: https://sidun-av.github.io/antresol/install.html
@@ -18,6 +18,16 @@ Antresol is a self-hosted home media server and a player app for iPhone, iPad an
 - **Offline** — save a film, an album or a book to the device before a trip.
 - **Family** — profiles with passwords and kid profiles with age limits.
 - **Web app** — the same library in any browser, installable as a PWA.
+
+## Apps
+
+Besides the app for iPhone, iPad and Mac, Antresol now has apps for the TV and for Android. Like the main app, each of them connects only to the Antresol server you run yourself: enter its address, choose a profile and play. They provide no content.
+
+- **Apple TV** (tvOS 17 or later) — films and TV shows, music, audiobooks, manga and comics on the big screen, with Continue Watching and Recently Added in the Top Shelf on the Home screen. *Coming soon to the App Store.*
+- **Android TV and Google TV** (Android 8.0 or later) — films and TV shows, music, audiobooks, manga and comics, made for the remote; music keeps playing in the background. *Coming soon to Google Play.*
+- **Android phones and tablets** (Android 8.0 or later) — films and TV shows with Picture in Picture, music and audiobooks with background playback, manga, comics and PDF books. *Coming soon to Google Play.*
+
+Offline downloads and the EPUB, FB2 and MOBI reader are in the iPhone, iPad and Mac app for now. Profiles, positions, Watched marks, favourites and playlists are kept on your server, so you can start on one device and carry on on another.
 
 ## Install the server
 
@@ -61,7 +71,7 @@ On macOS the binary is not signed yet: before the first run, execute `xattr -d c
    | `media/books/manga/` | comics and manga in CBZ |
 
 3. Create profiles for your family. Give kid profiles an age limit.
-4. Install the Antresol app on iPhone, iPad or Mac and enter the server address.
+4. Install the Antresol app on iPhone, iPad, Mac, Apple TV or an Android phone, tablet or TV, and enter the server address, for example `http://192.168.1.10:8420`. The Apple TV and Android apps are coming soon to the App Store and Google Play. Step-by-step help: [Support](https://sidun-av.github.io/antresol/support.html).
 
 ## Main settings
 
@@ -77,7 +87,7 @@ For access over the internet, use https through a reverse proxy or a VPN such as
 
 ## Privacy
 
-The developer collects no data. The app talks only to the server address you enter; the server runs on your hardware and is controlled by you. Details: [privacy policy](https://sidun-av.github.io/antresol/privacy.html).
+The developer collects no data. The apps have no analytics, advertising or tracking and talk only to the server address you enter; the server runs on your hardware and is controlled by you. Details: [privacy policy](https://sidun-av.github.io/antresol/privacy.html).
 
 ## Support
 
