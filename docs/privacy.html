@@ -6,51 +6,53 @@
 <body><header><a class="brand" href="index.html">Antresol</a><nav><a href="install.html">Install</a><a href="support.html">Support</a><a href="privacy.html" aria-current="page">Privacy</a><a class="lang" href="ru/privacy.html" hreflang="ru" lang="ru">Русский</a></nav></header>
 <main>
 <h1>Antresol Privacy Policy</h1>
-<p>Effective 7 November 2026.</p>
-<p>Antresol is an app for iPhone, iPad, Mac and Apple TV that browses and plays your own media library: films, TV shows, music, books, comics and audiobooks (on Apple TV: films, TV shows and music). The library lives on an Antresol server that you, or your family's administrator, run on your own computer or NAS. The developer provides no content and runs no servers that your data passes through.</p>
+<p>Effective 10 November 2026.</p>
+<p>Antresol is an app for iPhone, iPad, Mac, Apple TV, Android phones and tablets ("Antresol" on Google Play) and Android TV ("Antresol TV" on Google Play) that browses and plays your own media library: films, TV shows, music, books, comics and audiobooks (on Apple TV: films, TV shows and music; on Android TV: films, TV shows, music, audiobooks and comics). This policy covers all of these apps; where they differ, it says so. The library lives on an Antresol server that you, or your family's administrator, run on your own computer or NAS. The developer provides no content and runs no servers that your data passes through.</p>
 <h2>Summary</h2>
 <ul>
-<li><strong>The developer collects no data.</strong> The app has no analytics, advertising, tracking, third-party SDKs or crash reporting of its own.</li>
+<li><strong>The developer collects no data.</strong> The apps have no analytics, advertising, tracking or crash reporting of their own, and no third-party code that sends data anywhere.</li>
 <li>The app exchanges data <strong>only with the server address you enter</strong>. It also loads some artwork from public websites (see below).</li>
-<li>Your sign-in token is stored in the <strong>Keychain</strong> on your device.</li>
-<li>Files you save for offline use stay <strong>on your device</strong> and are removed with the app.</li>
+<li>Your sign-in token is stored <strong>on your device</strong>: in the Keychain on Apple devices, encrypted with an Android Keystore key on Android.</li>
+<li>Files you save for offline use (on Apple devices) and cached files stay <strong>on your device</strong> and are removed with the app.</li>
 </ul>
 <h2>What is processed, and where</h2>
 <h3>On your Antresol server</h3>
 <p>Your server is not the developer's server. Its administrator, usually you, controls it. The app sends it:</p>
 <ul>
 <li>your profile name and password when you sign in. The password is checked by the server and is not stored by the app;</li>
-<li>a <strong>device name</strong>, shown in the server's list of devices. On iPhone and iPad this is the device type (for example "iPhone"). On Apple TV it is "Apple TV". On a Mac it is the computer's name, which often contains your own name. The server's administrator can remove a device from that list;</li>
-<li>the device model (for example "iPhone17,3"), the app version and a random identifier of this installation, so that the server can tell your devices apart;</li>
+<li>a <strong>device name</strong>, shown in the server's list of devices. On iPhone and iPad this is the device type (for example "iPhone"). On Apple TV it is "Apple TV". On a Mac it is the computer's name, which often contains your own name. On an Android phone or tablet it is the maker and model (for example "Google Pixel 8"). On Android TV it is "Android TV" with the model. The server's administrator can remove a device from that list;</li>
+<li>the device model (for example "iPhone17,3" or "Pixel 8"), the app version and a random identifier of this installation, so that the server can tell your devices apart;</li>
 <li>the interface language of the app, so that the server answers in that language;</li>
 <li>what you search for in your library;</li>
 <li>your viewing, reading and listening positions, "Watched" marks, your Watchlist, favourites and playlists;</li>
-<li>requests for copies that you download to the device.</li>
+<li>on Apple devices, requests for copies that you download to the device.</li>
 </ul>
 <p>Song lyrics, subtitles and descriptions are fetched by your server, not by the app. The app gets them only from your server.</p>
 <p>All of this is stored on your server and is governed by its administrator's rules. The developer has no access to it.</p>
 <h3>On your device</h3>
 <ul>
-<li>A <strong>sign-in token</strong> for each profile, in the device Keychain. Only this app can read it (on Apple TV, also its Top Shelf extension), and it is not synced to your other devices.</li>
+<li>A <strong>sign-in token</strong> for each profile. On Apple devices it is in the device Keychain; only this app can read it (on Apple TV, also its Top Shelf extension), and it is not synced to your other devices. On Android it is in the app's private storage, encrypted with a key kept in the Android Keystore.</li>
 <li>On Apple TV, the Top Shelf extension uses the same sign-in to ask your server for your Up Next items and keeps their artwork in the app's cache.</li>
 <li>The list of servers and profiles, your settings (reading theme, video quality, "Download over Wi-Fi Only" and so on) and a random device identifier, in the app's settings.</li>
 <li>Files you download to the device, cached artwork and books, and playback positions not yet sent to the server, in the app's container. The app checks free storage so that it does not fill up your device, and shows it on the Downloads screen.</li>
+<li>On Android, cached artwork and the PDF and subtitle files you open, in the app's cache. The Android apps do not save copies for offline use.</li>
 </ul>
-<p>These are removed when you delete the app. On iPhone, iPad and Apple TV, Keychain entries may survive the deletion; they are useless without the server and are overwritten the next time you sign in.</p>
+<p>These are removed when you delete the app. On iPhone, iPad and Apple TV, Keychain entries may survive the deletion; they are useless without the server and are overwritten the next time you sign in. The Android apps are excluded from Android backups and device-to-device transfer, so none of this leaves the device that way.</p>
 <h3>Artwork from public websites</h3>
 <p>Your server points to some posters, backdrops and covers on public websites: The Movie Database (TMDB), Cover Art Archive and Open Library. The app loads these images directly, <strong>without</strong> any of your sign-in data. Those sites see the device's IP address and the image requested, as with any web page, and their own privacy policies apply.</p>
-<h3>Apple</h3>
-<p>If you have chosen to share analytics with app developers in your device settings, Apple may share crash reports and usage statistics about the app with the developer. This is controlled by Apple and by your settings, not by the app.</p>
+<h3>Apple and Google</h3>
+<p>If you have chosen to share analytics with app developers in your device settings, Apple may share crash reports and usage statistics about the app with the developer. On Android, if you have turned on usage and diagnostics sharing, Google Play may give the developer crash and performance reports about the app (Android vitals). This is controlled by Apple, Google and your settings, not by the app.</p>
 <h2>Network and security</h2>
 <ul>
 <li>The app connects to the server address you entered, at home or over the internet.</li>
 <li>At home, iOS, tvOS and macOS may ask for permission to access the local network. The app uses it only to reach your server.</li>
-<li>If an address outside your home network starts with <code>http://</code> rather than <code>https://</code>, sign-in data travels unencrypted. The app warns you about this. For access over the internet, use https or a VPN such as Tailscale.</li>
+<li>On Android phones the app may ask for permission to show notifications. It uses them only for playback controls of music and audiobooks.</li>
+<li>If an address outside your home network starts with <code>http://</code> rather than <code>https://</code>, sign-in data travels unencrypted. The app on Apple devices warns you about this. For access over the internet, use https or a VPN such as Tailscale.</li>
 </ul>
 <h2>Children</h2>
 <p>The app is not directed at children and collects no data about them. Kid profiles and age limits are set up by your server's administrator.</p>
-<h2>Demo server for App Review</h2>
-<p>The developer may run a demonstration server with openly licensed content so that Apple can review the app. Its logs contain only the reviewers' actions and are used only to run that server.</p>
+<h2>Demo server for app review</h2>
+<p>The developer may run a demonstration server with openly licensed content so that Apple and Google can review the apps. Its logs contain only the reviewers' actions and are used only to run that server.</p>
 <h2>Changes and contact</h2>
 <p>If this policy changes, the new version will be published at the same address with a new effective date. For privacy questions, write to <a href="mailto:sidun.av@gmail.com">sidun.av@gmail.com</a> or open an issue at <a href="https://github.com/sidun-av/antresol/issues">https://github.com/sidun-av/antresol/issues</a>.</p>
 </main>
